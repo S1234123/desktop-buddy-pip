@@ -1,0 +1,14 @@
+__pycache__/
+*.pyc
+
+# Personal save data - never commit
+data/save.json
+data/settings.json
+data/*.bak
+data/*.tmp
+data/*.corrupt-*.json
+
+# PyInstaller output
+build/
+dist/
+data/*.log

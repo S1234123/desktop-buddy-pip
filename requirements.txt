@@ -1,0 +1,9 @@
+# Runtime dependencies for Desktop Buddy.
+# Everything else is the Python standard library (Tkinter included).
+#
+# Pillow is only used to read real sprite sheets / accessory PNGs from assets/. Without it the built-in
+# placeholder art is used, so it is optional - but it is bundled into the release exe so custom art works.
+Pillow>=10.0
+
+# Build tooling (PyInstaller) is intentionally NOT listed here: the release workflow installs it on the
+# GitHub runner, so you never need it locally.
